@@ -45,7 +45,7 @@
     .button.secondary{background:transparent;color:var(--blue)}
     .button.secondary:hover{background:#eff5fc}
     .button svg{width:17px;height:17px;flex:none}
-    .hero-art{width:100%;max-width:280px;aspect-ratio:431/549;justify-self:end;border-top:4px solid var(--blue);background:#edf2f8;padding:14px}
+    .hero-art{width:100%;max-width:280px;aspect-ratio:431/549;justify-self:end;align-self:end;border-top:4px solid var(--blue);background:#edf2f8;padding:14px}
     .hero-art img{display:block;width:100%;height:100%;object-fit:contain;object-position:center top}
     .section{border-top:1px solid var(--line);padding:86px 0 96px;scroll-margin-top:20px}
     .section-grid{display:grid;grid-template-columns:28% minmax(0,1fr);gap:40px}
@@ -83,7 +83,8 @@
     .site-footer{background:var(--navy);color:#b9c6cf;border-top:1px solid #526170}
     .footer-inner{display:flex;justify-content:space-between;gap:20px;padding:26px 0;font-size:12px}
     .footer-inner strong{color:#fff;font-weight:700}
-    @media(max-width:800px){.wrap{width:min(100% - 40px,1180px)}.header-inner{padding:18px 0;align-items:flex-start;flex-direction:column;gap:10px}.nav{gap:0 22px}.hero{min-height:auto;grid-template-columns:1fr;padding-top:65px;padding-bottom:65px}.hero-art{justify-self:start;max-width:230px}.section{padding:65px 0 73px}.section-grid{grid-template-columns:1fr;gap:18px}.section-index{padding:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 40px,1180px)}.header-inner{padding:18px 0;align-items:flex-start;flex-direction:column;gap:10px}.nav{gap:0 22px}.hero{min-height:auto;grid-template-columns:minmax(0,1fr) 220px;gap:24px;padding-top:65px;padding-bottom:65px}h1{font-size:clamp(46px,7.8vw,62px)}.hero-art{max-width:220px}.section{padding:65px 0 73px}.section-grid{grid-template-columns:1fr;gap:18px}.section-index{padding:0}}
+    @media(max-width:600px){.hero{grid-template-columns:1fr}.hero-art{justify-self:start;max-width:210px}}
     @media(max-width:540px){h1{font-size:clamp(46px,12vw,68px)}.hero{padding-top:50px;gap:38px}.hero-art{max-width:210px}.focus-card{align-items:flex-start;flex-direction:column;padding:24px}.contact-list{grid-template-columns:1fr}.certificate-copy{padding:23px}.certificate-image{padding:8px}.footer-inner{flex-direction:column;gap:4px}.actions{gap:12px}.actions .button{flex:1 1 auto}.wordmark{font-size:12px}.nav{gap:0 16px}}
   </style>
 </head>
